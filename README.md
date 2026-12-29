@@ -32,7 +32,57 @@ I enjoy investigating difficult questions, evaluating models critically, and tra
 
 ## Selected Projects & Research
 
-### 01 / Global Terrorism Data Analysis
+### 01 / ASTRA: Disaster Reconnaissance Simulator
+**Optimization · Generative AI · Python**
+
+[View Repository](https://github.com/katelynmccullough/astra)
+
+Built for the Florida Polytechnic University AI Hackathon (December 2026). ASTRA compares ways to assign limited aircraft to critical infrastructure checks after a hurricane.
+
+- Used Gemini with Google Search grounding to find public hospitals, bridges and essential services, and kept the source for each one.
+- Modeled aircraft assignment as a mixed-integer optimization problem in SciPy, with fleet, range, site and round limits.
+- Replayed Hurricane Milton: in one recorded run, the example fleet covered **11 of 23** sites, and the model estimated **4 more aircraft** for full coverage.
+- Deployed on Google Cloud Run, with **97 offline tests**.
+
+*A research simulation, not operational guidance.*
+
+`Python` `SciPy` `NumPy` `Gemini` `Google Cloud Run` `Optimization`
+
+---
+
+### 02 / Riskle: Wordle Prediction Game
+**PostgreSQL · Full-Stack Development · Testing**
+
+[View Repository](https://github.com/katelynmccullough/riskle)
+
+A Chrome extension and web dashboard where friends predict their Wordle results with fictional coins.
+
+- Designed a PostgreSQL schema with a transaction ledger, server-side settlement functions and row-level security.
+- Built the dashboard in Next.js and the browser side panel in React.
+- Recorded **81 unit and database tests** and **13 browser tests** passing.
+
+`SQL` `PostgreSQL` `Supabase` `TypeScript` `Next.js`
+
+---
+
+### 03 / Constructing "You": Human vs. AI Fiction
+**NLP · AI Ethics · Python**
+
+[View Repository](https://github.com/katelynmccullough/constructing-you)
+
+Compared how human authors, ChatGPT and Gemini describe the reader when continuing the same second-person stories.
+
+- Built a reproducible Python pipeline that cleans, segments and scores **73,217 words** across 30 chapters.
+- Used matched comparisons and sensitivity checks that exclude problem stories.
+- Measured the keyword method against labeled excerpts and reported its low recall as a limitation.
+
+*Exploratory results from 10 matched stories.*
+
+`Python` `pandas` `NLP` `Matplotlib` `Research Methods`
+
+---
+
+### 04 / Global Terrorism Data Analysis
 **Statistical Learning · Classification · Geographic Analysis**
 
 [View Repository](https://github.com/katelynmccullough/global-terrorism-data-analysis) · [Full Research Report](https://katelynmccullough.github.io/global-terrorism-data-analysis/)
@@ -42,20 +92,18 @@ Analyzed **209,706 historical terrorism incidents (1970–2020)** using supervis
 **Selected results:**
 
 - Compared Logistic Regression, Random Forest, Balanced Random Forest, and XGBoost.
-- Improved minority-class recall from **10.5% to 42.1%** with an up-sampled Random Forest.
-- Achieved **82.95% overall accuracy** and **65.2% balanced accuracy** with the balanced model.
+- Improved Random Forest minority-class recall from **10.5% to 42.1%** with up-sampling.
+- Reached the highest balanced accuracy, **68.1%**, with a class-weighted XGBoost model that found **65.9%** of minority-class cases.
 - Examined why a majority-class baseline can achieve high accuracy while failing to detect the minority class.
 - Explored geographic patterns using K-Means clustering.
 
 **Methodological focus:** Class imbalance, model evaluation, statistical interpretation, and predictive modeling.
 
-*Metrics are from the original academic report and have not been independently revalidated. XGBoost evaluation requires correction before comparative interpretation.*
-
 `R` `Random Forest` `Logistic Regression` `XGBoost` `K-Means` `Statistical Learning`
 
 ---
 
-### 02 / State Sponsorship & Terrorist Organization Lethality
+### 05 / State Sponsorship & Terrorist Organization Lethality
 **Econometrics · Regression · Observational Research**
 
 [View Repository](https://github.com/katelynmccullough/state-sponsorship-terrorism-lethality)
@@ -80,7 +128,7 @@ Investigated the relationship between state sponsorship and recorded civilian fa
 
 ---
 
-### 03 / Katelyn Codes
+### 06 / Katelyn Codes
 **Frontend Development · Technical Education · AI**
 
 [View Repository](https://github.com/katelynmccullough/katelyncodes) · [Live Website](https://katelynmccullough.github.io/katelyncodes/)
@@ -98,23 +146,6 @@ Developed a multi-page technology education platform using Astro and JavaScript.
 
 ---
 
-### 04 / Personal Links Website
-**Frontend Engineering · JavaScript · Accessibility**
-
-[View Repository](https://github.com/katelynmccullough/katelynmccullough.github.io) · [Live Website](https://katelynmccullough.github.io/)
-
-Developed a lightweight personal website using semantic HTML, CSS, and vanilla JavaScript.
-
-- Implemented configuration-driven link rendering.
-- Added URL validation and DOM-based content generation.
-- Designed responsive layouts and keyboard-accessible navigation.
-- Supported reduced-motion preferences.
-- Deployed through GitHub Pages without a frontend framework.
-
-`JavaScript` `HTML` `CSS` `Accessibility` `Responsive Design`
-
----
-
 ## Technical Stack
 
 <div align="center">
@@ -124,19 +155,22 @@ Developed a lightweight personal website using semantic HTML, CSS, and vanilla J
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL_/_PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
 
 **Machine Learning & Statistical Computing**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 **Development & Infrastructure**
 
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
